@@ -75,7 +75,7 @@ commands = [
     },
     {
         "name": "Start tailscaled",
-        "cmd": ["tailscaled", "--tun=userspace-networking"]
+        "cmd": ["tailscaled", "--tun=userspace-networking &"]
     }
 ]
 
